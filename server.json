@@ -3,7 +3,7 @@
   "name": "com.breakreach/breakreach",
   "title": "Breakreach",
   "description": "Schedule and publish posts on 21 social networks, answer comments and DMs, read post analytics.",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "websiteUrl": "https://www.breakreach.com/agents",
   "repository": { "url": "https://github.com/Breakreach/breakreach", "source": "github" },
   "icons": [{ "src": "https://www.breakreach.com/logo-256.png", "mimeType": "image/png", "sizes": ["256x256"] }],
