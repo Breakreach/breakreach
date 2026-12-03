@@ -11,7 +11,7 @@ The post goes out through the LinkedIn API on a connected account. Nothing has t
 
 ## Install
 
-The server runs over stdio and needs one environment variable: a Breakreach API key, which is what holds your connected LinkedIn account. Create one free at [breakreach.com](https://www.breakreach.com), connect LinkedIn, then take the key from **Settings → API & MCP**.
+The server runs over stdio and needs one environment variable: a Breakreach API key, which is what holds your connected LinkedIn account. Sign up at [breakreach.com](https://www.breakreach.com), start the trial, connect LinkedIn, then take the key from **Settings → API & MCP**. Breakreach is a paid service: without an active trial or plan the API answers 402.
 
 **Claude Code**
 
@@ -71,7 +71,7 @@ Sister servers, same shape: [instagram-mcp](https://github.com/Breakreach/instag
 
 ## Questions people actually ask
 
-**Is it free?** This server is MIT licensed and free. It talks to Breakreach, where reading is free and publishing needs a plan, from $29 a month.
+**Is it free?** This server is MIT licensed, and free to use and change. It talks to Breakreach, which is paid: plans start at $29 a month and there is a 7-day trial. The key needs one of the two, for reading as well as publishing.
 
 **Does it post without me confirming?** Yes. It is a direct publish on the connected account.
 
