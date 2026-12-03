@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "breakreach": {
+      "type": "http",
+      "url": "https://api.breakreach.com/mcp",
+      "note": "Breakreach publishes and schedules social media posts on 20 networks and reads back comments, reviews, direct messages and analytics for the accounts the user connects. OAuth sign-in; a Breakreach account is needed and the service is paid, with a 7-day trial."
+    }
+  }
+}
