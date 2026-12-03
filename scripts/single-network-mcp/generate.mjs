@@ -11,7 +11,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
-const VERSION = "0.1.0";
+const VERSION = "0.1.1";
 
 const argOut = process.argv.indexOf("--out");
 const OUT = resolve(argOut > 0 ? process.argv[argOut + 1] : join(process.env.HOME, "dev"));
