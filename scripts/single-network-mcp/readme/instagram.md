@@ -35,7 +35,7 @@ claude mcp add instagram --env BREAKREACH_API_KEY=br_your_key -- npx -y @breakre
 
 **Cursor** — `~/.cursor/mcp.json`, same block as above.
 
-**ChatGPT, and anything that wants a remote server**: ChatGPT connectors cannot run a local command, so point it at the hosted Breakreach server instead, `https://api.breakreach.com/mcp`, which covers Instagram and 19 other networks behind OAuth. Setup per client: [breakreach.com/agents](https://www.breakreach.com/agents).
+**ChatGPT, and anything that wants a remote server**: ChatGPT connectors cannot run a local command, so point it at the hosted Breakreach server instead, `https://api.breakreach.com/mcp`, which covers Instagram and 20 other networks behind OAuth. Setup per client: [breakreach.com/agents](https://www.breakreach.com/agents).
 
 ## Tools
 
@@ -72,7 +72,7 @@ These are the platform's rules, not ours, and they are the part that usually bre
 
 ## Why a single-network server
 
-An assistant handed two dozen tools spread over twenty networks spends its first turn working out which one it wants. Handed `post_to_instagram`, it posts. If you do want every network in one place (Instagram, TikTok, LinkedIn, X, YouTube, Facebook, Threads, Pinterest, Bluesky, Reddit, Telegram, Discord, Slack, Mastodon, WordPress, Ghost, Dev.to, Hashnode, Tumblr, Google Business Profile), that is the hosted server at `https://api.breakreach.com/mcp`.
+An assistant handed two dozen tools spread over twenty-one networks spends its first turn working out which one it wants. Handed `post_to_instagram`, it posts. If you do want every network in one place (Instagram, TikTok, LinkedIn, X, YouTube, Facebook, Threads, Pinterest, Bluesky, Reddit, Telegram, Discord, Slack, Mastodon, Pixelfed, WordPress, Ghost, Dev.to, Hashnode, Tumblr, Google Business Profile), that is the hosted server at `https://api.breakreach.com/mcp`.
 
 Sister servers, same shape: [tiktok-mcp](https://github.com/Breakreach/tiktok-mcp), [linkedin-mcp](https://github.com/Breakreach/linkedin-mcp).
 
